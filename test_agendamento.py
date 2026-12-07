@@ -1,7 +1,7 @@
 def test_cadastro():
-    nome = "Dani"
-    assert nome == "Dani"
+    nome = 1
+    assert nome == 1
 
 def test_agendamento():
-    data = "2026-12-10"
-    assert data != "
+    data = 20261210
+    assert data != 0
