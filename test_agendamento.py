@@ -5,3 +5,4 @@ def test_cadastro():
 def test_agendamento():
     data = 20261210
     assert data != 0
+
