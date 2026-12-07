@@ -1,60 +1,6 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Consultora Dani - Cadastro do Cliente</title>
-<style>
-body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #ff6fae, #a855f7); margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
-.card { background: white; padding: 30px; border-radius: 20px; width: 100%; max-width: 380px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); text-align: center; }
-.card h1 { color: #d63384; font-size: 24px; margin-bottom: 5px; }
-.card p { color: #666; font-size: 14px; margin-top: 0; }
-label { display: block; text-align: left; font-weight: bold; margin-top: 15px; color: #333; font-size: 14px; }
-input { width: 100%; padding: 12px; margin-top: 5px; border: 1px solid #ddd; border-radius: 10px; font-size: 15px; box-sizing: border-box; }
-button { width: 100%; padding: 14px; background: #25D366; color: white; border: none; border-radius: 10px; font-size: 16px; font-weight: bold; margin-top: 20px; cursor: pointer; }
-button:hover { background: #1da851; }
-#msg { margin-top: 15px; font-weight: bold; color: #22c55e; }
-.footer { margin-top: 15px; font-size: 12px; color: #999; }
-</style>
-</head>
-<body>
-<div class="card">
-<h1>💖 Consultora Dani</h1>
-<p>Empréstimos e Crédito Consignado<br>Cadastre-se e receba atendimento!</p>
-
-<label>Nome:</label>
-<input type="text" id="nome" placeholder="Digite seu nome">
-
-<label>Telefone / WhatsApp:</label>
-<input type="text" id="telefone" placeholder="(11) 96033-0098">
-
-<label>E-mail:</label>
-<input type="email" id="email" placeholder="exemplo@email.com">
-
-<button onclick="cadastrar()">Quero ser atendida no WhatsApp! ✨</button>
-<div id="msg"></div>
-
-<div class="footer">Consultora Dani - Atendimento rápido e seguro</div>
-</div>
-
-<script>
-function cadastrar() {
-  var nome = document.getElementById("nome").value;
-  var telefone = document.getElementById("telefone").value;
-  var email = document.getElementById("email").value;
-  var msg = document.getElementById("msg");
-  if (nome === "") {
-    msg.innerHTML = "Por favor, digite seu nome!";
-    msg.style.color = "red";
-    return;
-  }
-  msg.style.color = "#22c55e";
-  msg.innerHTML = "Obrigada, " + nome + "! Te levando pro WhatsApp... 💖";
-
-  var mensagem = "Oi Dani! Sou " + nome + ", meu telefone é " + telefone + " e meu e-mail é " + email + ". Quero uma simulação de empréstimo!";
-  var link = "https://wa.me/5511960330098?text=" + encodeURIComponent(mensagem);
-  setTimeout(function(){ window.open(link, "_blank"); }, 1000);
-}
-</script>
-</body>
-</html>
+<h1>MVP Agendamento</h1>
+<p>Agende sua consulta</p>
+Nome: <input placeholder="Digite seu nome"><br><br>
+Data: <input type="date"><br><br>
+<button>Agendar</button>
+<p>Agendamento realizado com sucesso!</p>
